@@ -1,462 +1,227 @@
 <!doctype html>
-<html class="no-js" lang="zxx">
-
+<html lang="en" class="dark scroll-smooth">
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Jony</title>
-    <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- <link rel="manifest" href="site.webmanifest"> -->
-    <link rel="shortcut icon" type="image/x-icon" href="img/favicon.png">
-    <!-- Place favicon.ico in the root directory -->
-
-    <!-- CSS here -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-    <link rel="stylesheet" href="css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/themify-icons.css">
-    <link rel="stylesheet" href="css/nice-select.css">
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/gijgo.css">
-    <link rel="stylesheet" href="css/animate.css">
-    <link rel="stylesheet" href="css/slick.css">
-    <link rel="stylesheet" href="css/slicknav.css">
-
-    <link rel="stylesheet" href="css/style.css">
-    <!-- <link rel="stylesheet" href="css/responsive.css"> -->
+    <title>Arnupab Srisookjareanchai - Portfolio</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkbg: '#0b132b',
+                        cardbg: '#1c2541',
+                        accent: '#38bdf8',
+                        accentHover: '#0284c7',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0b132b;
+            color: #e2e8f0;
+        }
+    </style>
 </head>
+<body class="bg-darkbg text-slate-200 antialiased selection:bg-accent selection:text-slate-900">
 
-<body>
-    <!--[if lte IE 9]>
-            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
-        <![endif]-->
-
-    <!-- header-start -->
-    <header>
-        <div class="header-area ">
-            <div id="sticky-header" class="main-header-area">
-                <div class="container-fluid ">
-                    <div class="header_bottom_border">
-                        <div class="row align-items-center">
-                            <div class="col-xl-3 col-lg-2">
-                                <div class="logo">
-                                    <a href="index.html">
-                                        <img src="img/logo.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="col-xl-6 col-lg-7">
-                                <div class="main-menu  d-none d-lg-block">
-                                    <nav>
-                                        <ul id="navigation">
-                                            <li><a href="index.html">home</a></li>
-                                            <li><a href="Works.html">Works</a></li>
-                                            <li><a href="Services.html">Services</a></li>
-                                            <li><a href="#">pages <i class="ti-angle-down"></i></a>
-                                                <ul class="submenu">
-                                                        <li><a href="works_details.html">work details</a></li>
-                                                        <li><a href="elements.html">elements</a></li>
-                                                </ul>
-                                            </li>
-                                            <li><a href="about.html">about</a></li>
-                                            <li><a href="#">blog <i class="ti-angle-down"></i></a>
-                                                <ul class="submenu">
-                                                    <li><a href="blog.html">blog</a></li>
-                                                    <li><a href="single-blog.html">single-blog</a></li>
-                                                </ul>
-                                            </li>
-                                            <li><a href="contact.html">Contact</a></li>
-                                        </ul>
-                                    </nav>
-                                </div>
-                            </div>
-                            <div class="col-xl-3 col-lg-3 d-none d-lg-block">
-                                <div class="Appointment">
-                                    <div class="book_btn d-none d-lg-block">
-                                        <a href="#">Let’s Talk</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <div class="mobile_menu d-block d-lg-none"></div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
+    <!-- NAVBAR -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-darkbg/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-bold tracking-tight text-white">
+                Port<span class="text-accent">Viewer</span>
+            </a>
+            <nav class="flex items-center gap-6 sm:gap-8 text-sm font-medium text-slate-400">
+                <a href="#hero" class="hover:text-white transition">Home</a>
+                <a href="#experience" class="hover:text-white transition">Experience</a>
+                <a href="#showcase" class="hover:text-white transition">Showcase</a>
+                <a href="#certificates" class="hover:text-white transition">Certificates</a>
+            </nav>
         </div>
     </header>
-    <!-- header-end -->
 
-    <!-- slider_area_start -->
-    <div class="slider_area">
-        <div class="single_slider  d-flex align-items-center slider_bg_1">
-            <div class="container">
-                <div class="row align-items-center position-relative">
-                    <div class="col-lg-9">
-                        <div class="slider_text">
-                            <h3>Hi there, I am Jony <br>
-                                <span>Creative Director</span></h3>
-                        <a class="boxed-btn3-line" href="#">View Works</a>
-                        </div>
-                    </div>
-                    <div class="my_img d-none d-lg-block">
-                        <img src="img/about/my_img.png" alt="">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- slider_area_end -->
+    <main class="pt-24 pb-16 px-6 max-w-4xl mx-auto space-y-24">
 
-    <div class="download_area">
-        <div class="container">
-            <div class="row">
-                <div class="col-xl-10">
-                    <div class="download_text">
-                        <h3>I’m a Creative director based on New York, who loves clean, simple & unique design. I also enjoy crafting </h3>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-6 col-md-6">
-                    <div class="download_left">
-                        <p>Proin laoreet elementum ligula, ac tincidunt lorem accumsan nec. Fusce eget urna ante. Donec massa velit, varius a accumsan ac, tempor iaculis massa. Sed placerat justo sed libero varius vulputate. Ut a mi tempus massa malesuada fermentum.
-                        </p>
-                        <p>Sed eleifend sed nibh nec fringilla. Donec eu cursus sem, vitae tristique ante. Cras pretium rutrum egestas. Integer ultrices libero sed justo vehicula, eget </p>
-                        <a href="#" class="boxed-btn3-line">Download CV</a>
-                    </div>
-                </div>
-                <div class="col-lg-5 offset-lg-1 col-md-6">
-                    <div class="progress_skills">
-                        <div class="single_progress">
-                            <div class="label d-flex justify-content-between">
-                                <span>Wireframing</span>
-                                <span>90%</span>
-                            </div>
-                                <div class="progress">
-                                        <div class="progress-bar " role="progressbar" style="width: 90%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                                      </div>
-                        </div>
-                        <div class="single_progress">
-                                <div class="label d-flex justify-content-between">
-                                        <span>UI/UX</span>
-                                        <span>70%</span>
-                                    </div>
-                                <div class="progress">
-                                        <div class="progress-bar " role="progressbar" style="width: 70%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                                      </div>
-                        </div>
-                        <div class="single_progress">
-                                <div class="label d-flex justify-content-between">
-                                        <span>Interaction design</span>
-                                        <span>45%</span>
-                                    </div>
-                                <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width: 45%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                                      </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="pt-8 text-left space-y-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-accent">BACKEND DEVELOPER & SOFTWARE DEVELOPER</span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight">
+                Hi, I'm <span class="text-accent">Arnupab</span>
+            </h1>
+            <p class="text-slate-400 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Computer Science graduate from University of Phayao specializing in Backend & Software Development . Experienced in building data processing pipelines, RESTful API integrations, and working with relational databases (MySQL) .
+            </p>
 
-    <!-- service_area start  -->
-    <div class="service_area">
-        <div class="container">
-            <div class="row">
-                <div class="col-xl-12">
-                    <div class="section_title mb-50">
-                        <h3>My Services</h3>
-                    </div>
+            <!-- CONTACT INFO & STATS -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 border-t border-slate-800/80 max-w-2xl text-xs text-slate-400">
+                <div>
+                    <span class="block text-slate-500 mb-1"><i class="fa-solid fa-location-dot text-accent mr-1"></i> Location</span>
+                    <strong class="text-white">Saraburi, Thailand</strong> 
+                </div>
+                <div>
+                    <span class="block text-slate-500 mb-1"><i class="fa-solid fa-envelope text-accent mr-1"></i> Email</span>
+                    <a href="mailto:arnupab1412c@gmail.com" class="text-white hover:underline">arnupab1412c@gmail.com</a> 
+                </div>
+                <div>
+                    <span class="block text-slate-500 mb-1"><i class="fa-solid fa-phone text-accent mr-1"></i> Phone</span>
+                    <strong class="text-white">061-435-8038</strong> 
+                </div>
+                <div>
+                    <span class="block text-slate-500 mb-1"><i class="fa-solid fa-graduation-cap text-accent mr-1"></i> GPA</span>
+                    <strong class="text-white">2.68 / 4.00</strong> 
                 </div>
             </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6">
-                    <div class="single_service text-center">
-                        <div class="icon">
-                            <img src="img/svg_icon/1.svg" alt="">
-                        </div>
-                        <h3>
-                                Web & Mobile Design
-                        </h3>
-                        <p>Sed eleifend sed nibh nec fringilla. Donec eu cursus sem vitae tristique ante ibero</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                    <div class="single_service text-center">
-                        <div class="icon">
-                            <img src="img/svg_icon/2.svg" alt="">
-                        </div>
-                        <h3>
-                                Web Development
-                        </h3>
-                        <p>Sed eleifend sed nibh nec fringilla. Donec eu cursus sem vitae tristique ante ibero</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                    <div class="single_service text-center">
-                        <div class="icon">
-                            <img src="img/svg_icon/3.svg" alt="">
-                        </div>
-                        <h3>
-                                E-commerce
-                        </h3>
-                        <p>Sed eleifend sed nibh nec fringilla. Donec eu cursus sem vitae tristique ante ibero</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- service_area end  -->
 
-    <!-- gallery_area start  -->
-    <div class="gallery_area">
-        <div class="container">
-            <div class="row">
-                <div class="col-xl-12">
-                    <div class="section_title mb-50">
-                        <h3>My Works</h3>
-                    </div>
+            <!-- PROFILE IMAGE CARD -->
+            <div class="pt-6">
+                <div class="relative w-full max-w-sm rounded-3xl overflow-hidden bg-cardbg border border-slate-700/60 p-2 shadow-2xl shadow-sky-950/30">
+                    <img src="img/about/me2.jpg" alt="Arnupab Srisookjareanchai" class="w-full h-80 object-cover rounded-2xl bg-slate-900">
                 </div>
             </div>
-            <div class="row justify-content-center">
-                <div class="col-xl-10 col-lg-10">
-                    <div class="row">
-                        <div class="col-xl-6 col-lg-6 col-md-6">
-                            <div class="single_gallery">
-                                <div class="thumb">
-                                    <img src="img/gallery/1.png" alt="">
-                                </div>
-                                <div class="gallery_heading">
-                                    <span>Mobile App</span>
-                                    <a href="works_details.html"><h4>Colorlib App Project</h4></a>
-                                </div>
-                            </div>
-                            <div class="single_gallery">
-                                <div class="thumb">
-                                    <img src="img/gallery/2.png" alt="">
-                                </div>
-                                <div class="gallery_heading">
-                                    <span>Mobile App</span>
-                                    <a href="works_details.html"><h4>Colorlib App Project</h4></a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-xl-6 col-lg-6 col-md-6">
-                            <div class="single_gallery">
-                                <div class="thumb">
-                                    <img src="img/gallery/3.png" alt="">
-                                </div>
-                                <div class="gallery_heading">
-                                    <span>Mobile App</span>
-                                    <a href="works_details.html"><h4>Colorlib App Project</h4></a>
-                                </div>
-                            </div>
-                            <div class="single_gallery">
-                                <div class="thumb">
-                                    <img src="img/gallery/4.png" alt="">
-                                </div>
-                                <div class="gallery_heading">
-                                    <span>Mobile App</span>
-                                    <a href="works_details.html"><h4>Colorlib App Project</h4></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="col-lg-12">
-                            <div class="more_works">
-                                    <a class="boxed-btn3-line" href="#">More Works</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- gallery_area end  -->
+        </section>
 
-        <!-- testimonial_area  -->
-        <div class="testimonial_area ">
-            <div class="container">
-                <div class="row">
-                    <div class="col-xl-12">
-                        <div class="section_title">
-                            <h3>What Clients say</h3>
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-xl-12">
-                        <div class="testmonial_active owl-carousel">
-                            <div class="single_carousel">
-                                <div class="row">
-                                    <div class="col-xl-9 col-md-9">
-                                        <div class="single_testmonial">
-                                            <p>“There are many variations of passages of Lorem Ipsum available, but the majority
-                                                have suffered alteration in some form by injected humour or randomised words
-                                                which don’t look even slightly believable. If you are going to use a passage.
-                                            </p>
-                                            <div class="testmonial_author">
-                                                <div class="thumb">
-                                                    <img src="img/case/testmonial.png" alt="">
-                                                </div>
-                                                <div class="author_name">
-                                                    <h3>Kalvin Piterson</h3>
-                                                    <span>Business Owner</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="single_carousel">
-                                <div class="row">
-                                    <div class="col-xl-9 col-md-9">
-                                        <div class="single_testmonial">
-                                            <p>“There are many variations of passages of Lorem Ipsum available, but the majority
-                                                have suffered alteration in some form by injected humour or randomised words
-                                                which don’t look even slightly believable. If you are going to use a passage.
-                                            </p>
-                                            <div class="testmonial_author">
-                                                <div class="thumb">
-                                                    <img src="img/case/testmonial.png" alt="">
-                                                </div>
-                                                <div class="author_name">
-                                                    <h3>Kalvin Piterson</h3>
-                                                    <span>Business Owner</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="single_carousel">
-                                <div class="row">
-                                    <div class="col-xl-9 col-md-9">
-                                        <div class="single_testmonial">
-                                            <p>“There are many variations of passages of Lorem Ipsum available, but the majority
-                                                have suffered alteration in some form by injected humour or randomised words
-                                                which don’t look even slightly believable. If you are going to use a passage.
-                                            </p>
-                                            <div class="testmonial_author">
-                                                <div class="thumb">
-                                                    <img src="img/case/testmonial.png" alt="">
-                                                </div>
-                                                <div class="author_name">
-                                                    <h3>Kalvin Piterson</h3>
-                                                    <span>Business Owner</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- 2. PROJECT EXPERIENCE SECTION -->
+        <section id="experience" class="space-y-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-accent">PROJECT EXPERIENCE</span>
+                <h2 class="text-3xl font-bold text-white mt-1">Bus Passenger Density Detection System</h2> 
             </div>
-        </div>
-        <!-- /testimonial_area  -->
-    
 
-    <!-- footer start -->
-    <footer class="footer">
-        <div class="footer_top">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8">
-                        <div class="lets_talk">
-                            <h3>Do you have any Project? <a href="#">Let’s Talk</a> </h3>
-                            <p>Sed eleifend sed nibh nec fringilla. Donec eu cursus sem, vitae tristique ante. Cras pretium rutrum egestas. Integer ultrices libero sed justo vehicula, eget tincidunt tortor tempus.</p>
-                        </div>
+            <div class="bg-cardbg border border-slate-700/60 rounded-3xl p-8 space-y-6">
+                <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-2 border-b border-slate-700/60 pb-4">
+                    <div>
+                        <h3 class="text-lg font-bold text-white">Database & Systems Developer</h3> 
+                        <p class="text-xs text-slate-400">University Final Project (OVERTIME System)</p> 
                     </div>
+                    <span class="text-xs font-semibold text-accent">2023 - Present</span> 
                 </div>
-                <div class="row">
-                    <div class="col-md-3">
-                        <div class="single_links d-flex justify-content-between align-items-center">
-                            <span>Behance</span>
-                            <a href="#"> <i class="fa fa-behance"></i> </a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="single_links d-flex justify-content-between align-items-center">
-                            <span>Dribbble</span>
-                            <a href="#"> <i class="fa fa-dribbble"></i> </a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="single_links d-flex justify-content-between align-items-center">
-                            <span>Medium</span>
-                            <a href="#"> <i class="fa fa-medium"></i> </a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="single_links d-flex justify-content-between align-items-center">
-                            <span>Linkedin</span>
-                            <a href="#"> <i class="fa fa-linkedin"></i> </a>
-                        </div>
-                    </div>
-                </div>
+
+                <ul class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-server text-accent mt-1"></i>
+                        <span><strong class="text-white">Database Architecture:</strong> Designed and implemented relational database schemas in MySQL to store and manage high-volume passenger density statistics and system logs efficiently.</span> 
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-brands fa-docker text-accent mt-1"></i>
+                        <span><strong class="text-white">System Infrastructure & Containerization:</strong> Configured system environments and managed containerization using Docker to ensure stable deployment and execution.</span> 
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-chart-line text-accent mt-1"></i>
+                        <span><strong class="text-white">Dashboard & System Integration:</strong> Contributed to developing the dashboard interface to query and visualize real-time density data from the database.</span> 
+                    </li>
+                </ul>
             </div>
-        </div>
-        <div class="copy-right_text">
-            <div class="container">
-                <div class="footer_border"></div>
-                <div class="row">
-                    <div class="col-xl-12">
-                        <p class="copy_right text-center">
-                            <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+        </section>
+
+        <!-- 3. PROJECT SHOWCASE SECTION (รูปภาพพร้อมบรรยาย) -->
+        <section id="showcase" class="space-y-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-accent">SYSTEM SHOWCASE</span>
+                <h2 class="text-3xl font-bold text-white mt-1">OVERTIME Platform Overview</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- SHOWCASE 1: Real-time Map & Station Status -->
+                <div class="bg-cardbg border border-slate-700/60 rounded-3xl p-5 flex flex-col justify-between space-y-4 hover:border-slate-500 transition">
+                    <div class="space-y-3">
+                        <div class="rounded-2xl overflow-hidden bg-slate-900 border border-slate-700 p-2 flex items-center justify-center">
+                            <img src="img/gallery/Screenshot 2026-07-26 040800.png" alt="Real-time Map & Station Status" class="w-full h-auto max-h-80 object-contain rounded-xl">
+                        </div>
+                        <h3 class="text-base font-bold text-white">1. Real-time Map & Station Status</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Interacts with interactive OpenStreetMap markers showing real-time passenger counts at each bus station, categorized by density status (e.g., Normal, Crowded).
                         </p>
                     </div>
                 </div>
+
+                <!-- SHOWCASE 2: LINE Messaging Notification -->
+                <div class="bg-cardbg border border-slate-700/60 rounded-3xl p-5 flex flex-col justify-between space-y-4 hover:border-slate-500 transition">
+                    <div class="space-y-3">
+                        <div class="rounded-2xl overflow-hidden bg-slate-900 border border-slate-700 p-2 flex items-center justify-center">
+                            <img src="img/gallery/Screenshot 2026-07-26 040816.png" alt="LINE Notification Alerts" class="w-full h-auto max-h-80 object-contain rounded-xl">
+                        </div>
+                        <h3 class="text-base font-bold text-white">2. LINE Notification Alerts</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Integrated LINE Messaging API webhook engine to broadcast instant automated crowd alerts to users and admins whenever passenger thresholds exceed set limits.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- SHOWCASE 3: Historical Analytics -->
+                <div class="bg-cardbg border border-slate-700/60 rounded-3xl p-5 flex flex-col justify-between space-y-4 hover:border-slate-500 transition">
+                    <div class="space-y-3">
+                        <div class="rounded-2xl overflow-hidden bg-slate-900 border border-slate-700 p-2 flex items-center justify-center">
+                            <img src="img/gallery/Screenshot 2026-07-26 040833.png" alt="Historical Analytics Dashboard" class="w-full h-auto max-h-80 object-contain rounded-xl">
+                        </div>
+                        <h3 class="text-base font-bold text-white">3. Historical Data Analytics</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Queries MySQL database log tables to generate detailed historical density bar charts based on specific camera nodes, date ranges, and time windows.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. CERTIFICATES SECTION -->
+        <section id="certificates" class="space-y-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-accent">CERTIFICATES</span>
+                <h2 class="text-3xl font-bold text-white mt-1">Certifications & Achievements</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- CERTIFICATE 1 -->
+                <div class="bg-cardbg border border-slate-700/60 rounded-3xl p-6 flex flex-col justify-between space-y-6 hover:border-slate-500 transition">
+                    <div class="space-y-4">
+                        <div class="rounded-2xl overflow-hidden bg-slate-900 border border-slate-700 aspect-video flex items-center justify-center">
+                            <img src="img/gallery/My Certificate1.jpg" alt="Certificate 1" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-base font-bold text-white">Startup Business Bootcamp Certificate</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Completed an intensive training program designed to transform innovative ideas into real business opportunities, focusing on market research, product development, and business strategy.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CERTIFICATE 2 -->
+                <div class="bg-cardbg border border-slate-700/60 rounded-3xl p-6 flex flex-col justify-between space-y-6 hover:border-slate-500 transition">
+                    <div class="space-y-4">
+                        <div class="rounded-2xl overflow-hidden bg-slate-900 border border-slate-700 aspect-video flex items-center justify-center">
+                            <img src="img/gallery/My Certificate2.jpg" alt="Certificate 2" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-base font-bold text-white">Computer Science Professional Skill Preparation</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Certified for completing specialized technical training and professional skill preparation in Computer Science, demonstrating proficiency in modern software engineering, system integration, and project management.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-500">
+        <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; <script>document.write(new Date().getFullYear());</script> Arnupab Srisookjareanchai. All rights reserved.</p>
+            <div class="flex items-center gap-4 text-slate-400">
+                <a href="mailto:arnupab1412c@gmail.com" class="hover:text-white transition"><i class="fa-solid fa-envelope text-base"></i></a>
             </div>
         </div>
     </footer>
-    <!--/ footer end  -->
 
-    <!-- link that opens popup -->
-    <script src=" https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"> </script>
-    <!-- JS here -->
-    <script src="js/vendor/modernizr-3.5.0.min.js"></script>
-    <script src="js/vendor/jquery-1.12.4.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/isotope.pkgd.min.js"></script>
-    <script src="js/ajax-form.js"></script>
-    <script src="js/waypoints.min.js"></script>
-    <script src="js/jquery.counterup.min.js"></script>
-    <script src="js/imagesloaded.pkgd.min.js"></script>
-    <script src="js/scrollIt.js"></script>
-    <script src="js/jquery.scrollUp.min.js"></script>
-    <script src="js/wow.min.js"></script>
-    <script src="js/nice-select.min.js"></script>
-    <script src="js/jquery.slicknav.min.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src="js/plugins.js"></script>
-    <!-- <script src="js/gijgo.min.js"></script> -->
-    <script src="js/slick.min.js"></script>
-
-
-
-    <!--contact js-->
-    <script src="js/contact.js"></script>
-    <script src="js/jquery.ajaxchimp.min.js"></script>
-    <script src="js/jquery.form.js"></script>
-    <script src="js/jquery.validate.min.js"></script>
-    <script src="js/mail-script.js"></script>
-
-
-    <script src="js/main.js"></script>
 </body>
-
 </html>
